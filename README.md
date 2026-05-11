@@ -15,4 +15,4 @@ A Python GUI application that calculates the monthly and yearly cost of owning a
 ## How to Run
 1. Install Python
 2. Run:
-python main.py
+Car Ownership Cost Calculator.py
